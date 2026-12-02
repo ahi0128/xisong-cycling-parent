@@ -4,71 +4,15 @@
     {
       "month": "2026-11",
       "opening": 0,
-      "income": 7528,
-      "expense": 211,
-      "closing": 7317,
+      "income": 0,
+      "expense": 205,
+      "closing": -205,
       "details": [
-        {
-          "date": "2026-11-24",
-          "kind": "expense",
-          "category": "測試",
-          "amount": 1,
-          "note": ""
-        },
-        {
-          "date": "2026-11-24",
-          "kind": "income",
-          "category": "測試2",
-          "amount": 5,
-          "note": "測試"
-        },
-        {
-          "date": "2026-11-24",
-          "kind": "expense",
-          "category": "水壺",
-          "amount": 5,
-          "note": "測試"
-        },
-        {
-          "date": "2026-11-24",
-          "kind": "income",
-          "category": "隊費",
-          "amount": 10,
-          "note": "測試"
-        },
-        {
-          "date": "2026-11-24",
-          "kind": "income",
-          "category": "隊費",
-          "amount": 13,
-          "note": "測試"
-        },
-        {
-          "date": "2026-11-25",
-          "kind": "income",
-          "category": "隊費（2026-11）",
-          "amount": 2500,
-          "note": ""
-        },
-        {
-          "date": "2026-11-25",
-          "kind": "income",
-          "category": "隊費（2026-11）",
-          "amount": 2500,
-          "note": ""
-        },
         {
           "date": "2026-11-25",
           "kind": "expense",
           "category": "香蕉",
           "amount": 205,
-          "note": "補給"
-        },
-        {
-          "date": "2026-11-25",
-          "kind": "income",
-          "category": "隊費（2026-12）",
-          "amount": 2500,
           "note": ""
         }
       ]
