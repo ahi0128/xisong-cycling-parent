@@ -20,9 +20,9 @@
     {
       "month": "2026-12",
       "opening": -205,
-      "income": 12500,
+      "income": 13000,
       "expense": 0,
-      "closing": 12295,
+      "closing": 12795,
       "details": [
         {
           "date": "2026-12-02",
@@ -180,6 +180,13 @@
         },
         {
           "date": "2026-12-02",
+          "kind": "income",
+          "category": "隊費（2026-12）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-03",
           "kind": "income",
           "category": "隊費（2026-12）",
           "amount": 500,
