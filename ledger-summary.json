@@ -112,9 +112,16 @@
       "month": "2026-12",
       "opening": -10270,
       "income": 16000,
-      "expense": 3010,
-      "closing": 2720,
+      "expense": 3290,
+      "closing": 2440,
       "details": [
+        {
+          "date": "2026-12-01",
+          "kind": "expense",
+          "category": "備用鑰匙",
+          "amount": 280,
+          "note": ""
+        },
         {
           "date": "2026-12-02",
           "kind": "income",
