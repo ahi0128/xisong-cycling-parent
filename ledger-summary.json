@@ -5,14 +5,21 @@
       "month": "2026-11",
       "opening": 0,
       "income": 0,
-      "expense": 5370,
-      "closing": -5370,
+      "expense": 6236,
+      "closing": -6236,
       "details": [
         {
           "date": "2026-11-03",
           "kind": "expense",
           "category": "加油",
           "amount": 1715,
+          "note": ""
+        },
+        {
+          "date": "2026-11-06",
+          "kind": "expense",
+          "category": "補給",
+          "amount": 866,
           "note": ""
         },
         {
@@ -47,10 +54,10 @@
     },
     {
       "month": "2026-12",
-      "opening": -5370,
+      "opening": -6236,
       "income": 15500,
       "expense": 0,
-      "closing": 10130,
+      "closing": 9264,
       "details": [
         {
           "date": "2026-12-02",
