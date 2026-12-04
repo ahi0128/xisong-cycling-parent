@@ -5,8 +5,8 @@
       "month": "2026-11",
       "opening": 0,
       "income": 0,
-      "expense": 7224,
-      "closing": -7224,
+      "expense": 9069,
+      "closing": -9069,
       "details": [
         {
           "date": "2026-11-03",
@@ -77,15 +77,22 @@
           "category": "補給",
           "amount": 358,
           "note": ""
+        },
+        {
+          "date": "2026-11-27",
+          "kind": "expense",
+          "category": "補給",
+          "amount": 1845,
+          "note": ""
         }
       ]
     },
     {
       "month": "2026-12",
-      "opening": -7224,
+      "opening": -9069,
       "income": 15500,
       "expense": 0,
-      "closing": 8276,
+      "closing": 6431,
       "details": [
         {
           "date": "2026-12-02",
