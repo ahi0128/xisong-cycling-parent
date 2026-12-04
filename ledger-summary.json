@@ -5,8 +5,8 @@
       "month": "2026-11",
       "opening": 0,
       "income": 0,
-      "expense": 9773,
-      "closing": -9773,
+      "expense": 10270,
+      "closing": -10270,
       "details": [
         {
           "date": "2026-11-03",
@@ -98,15 +98,22 @@
           "category": "補給",
           "amount": 1845,
           "note": ""
+        },
+        {
+          "date": "2026-11-30",
+          "kind": "expense",
+          "category": "單車耗材、補給",
+          "amount": 497,
+          "note": ""
         }
       ]
     },
     {
       "month": "2026-12",
-      "opening": -9773,
+      "opening": -10270,
       "income": 16000,
       "expense": 3010,
-      "closing": 3217,
+      "closing": 2720,
       "details": [
         {
           "date": "2026-12-02",
