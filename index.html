@@ -135,7 +135,7 @@ main{max-width:850px;margin:auto;padding:20px}section+section{margin-top:14px}.a
 </section>
 <section class="card parent-panel" id="team-calendar" hidden>
 <h2>車隊參賽行事曆</h2>
-<p>本頁刊登西松自由車隊已確認並公告的參賽行程。</p>
+<p>本頁刊登車隊已公告的參賽行程。全中運所附分項為大會公布的賽程，車隊各分項出賽安排以教練通知為準。</p>
 <div id="team-events" role="status">載入車隊賽程中…</div>
 <p><a href="#race-calendar">查看國內公開賽事與報名資訊</a></p>
 </section>
@@ -155,6 +155,29 @@ main{max-width:850px;margin:auto;padding:20px}section+section{margin-top:14px}.a
 </section>
 </main>
 <script>
+function appendOfficialSchedule(cell, details) {
+ if (!Array.isArray(details?.entries) || !details.entries.length) return;
+ const intro = document.createElement('small');
+ intro.style.display = 'block';
+ intro.textContent = '官方自由車分項（非車隊出賽名單）';
+ const schedule = document.createElement('ul');
+ schedule.style.cssText = 'margin: .25em 0 .5em; padding-inline-start: 1.25em';
+ for (const entry of details.entries) {
+  if (typeof entry !== 'string' || !entry) continue;
+  const item = document.createElement('li');
+  item.textContent = entry;
+  schedule.append(item);
+ }
+ cell.append(intro,schedule);
+ try {
+  const url = new URL(details.source);
+  if (url.protocol !== 'https:') return;
+  const source = document.createElement('a');
+  source.href = url.href;
+  source.textContent = '官方自由車技術手冊';
+  cell.append(source);
+ } catch { /* No verified source link. */ }
+}
 (()=>{
  const list=document.getElementById('team-events');
  let pending=false;
@@ -192,7 +215,9 @@ main{max-width:850px;margin:auto;padding:20px}section+section{margin-top:14px}.a
   for(const event of upcoming){
    const row=body.insertRow();
    row.insertCell().textContent=event.end&&event.end!==event.start?event.start+' 至 '+event.end:event.start;
-   row.insertCell().textContent=event.title;
+   const name=row.insertCell();
+   name.textContent=event.title;
+   appendOfficialSchedule(name,event.scheduleDetails);
    row.insertCell().textContent=event.venue||'待公告';
   }
   list.append(table);
@@ -324,6 +349,7 @@ showParentPanel();
    title.textContent = event.title;
    name.append(title);
    note(name,[event.discipline,event.status].filter(Boolean).join(' · '));
+   appendOfficialSchedule(name,event.scheduleDetails);
    row.insertCell().textContent = event.venue || '待公告';
    const registration = row.insertCell();
    const deadline = event.registrationDeadline;
