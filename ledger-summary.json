@@ -5,8 +5,8 @@
       "month": "2026-11",
       "opening": 0,
       "income": 0,
-      "expense": 6236,
-      "closing": -6236,
+      "expense": 6391,
+      "closing": -6391,
       "details": [
         {
           "date": "2026-11-03",
@@ -49,15 +49,22 @@
           "category": "香蕉",
           "amount": 205,
           "note": ""
+        },
+        {
+          "date": "2026-11-25",
+          "kind": "expense",
+          "category": "標籤、S形掛鉤",
+          "amount": 155,
+          "note": ""
         }
       ]
     },
     {
       "month": "2026-12",
-      "opening": -6236,
+      "opening": -6391,
       "income": 15500,
       "expense": 0,
-      "closing": 9264,
+      "closing": 9109,
       "details": [
         {
           "date": "2026-12-02",
