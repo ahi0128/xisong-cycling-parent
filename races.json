@@ -41,10 +41,11 @@
       "start": "2027-02-21",
       "end": "2027-02-22",
       "discipline": "公路",
-      "venue": "屏東縣",
-      "status": "日期已列，競賽細節待確認",
-      "source": "https://iplay.sa.gov.tw/GymCompetitionActivity",
-      "registrationNote": "報名期限待公告"
+      "venue": "屏東市堤防路（個人計時）／大路關主題樂園（公路繞圈起點）",
+      "status": "競賽規程已公告",
+      "source": "https://cycling.org.tw/2026/11/25/116%E5%B9%B4%E5%85%A8%E5%9C%8B%E4%B8%AD%E7%AD%89%E5%AD%B8%E6%A0%A1%E6%9A%A8%E5%9C%8B%E5%B0%8F%E8%87%AA%E7%94%B1%E8%BB%8A%E5%85%AC%E8%B7%AF%E9%8C%A6%E6%A8%99%E8%B3%BD-%E5%B1%8F%E6%9D%B1%E8%B3%BD/",
+      "registrationNote": "以學校為單位報名，規程未列截止時刻。2/20（六）14:30–15:30 在屏東縣體育發展中心報到，16:30 前繳交參賽確認單。",
+      "registrationDeadline": "2027-01-22"
     },
     {
       "title": "2027 梅山36彎自行車挑戰賽",
@@ -84,9 +85,19 @@
       "end": "2027-04-22",
       "discipline": "綜合賽會",
       "venue": "新北市",
-      "status": "大會會期，公路及場地分項待確認",
+      "status": "大會會期；自由車場地賽提前舉行",
       "source": "https://www.t-sports.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=8f05f64e7b7dee029f9b887c16336b39&id=502f4edfb925e407&mserno=80f554463f3ffb1cdf8c2eca4d6fe9ec",
-      "registrationNote": "報名期限待公告"
+      "registrationNote": "報名期限待公告",
+      "scheduleDetails": {
+        "source": "https://nyes.ylc.edu.tw/News_Content.aspx?n=109159&s=405406",
+        "entries": [
+          "4/9–10 場地練習｜臺中市立自由車場（清水）",
+          "4/11–13 場地賽｜臺中市立自由車場（清水）",
+          "4/14 登山車越野賽｜臺中市老外林道",
+          "4/19 個人公路計時賽｜新北市金山區磺清大橋",
+          "4/20 個人公路賽｜新北市金山區磺清大橋起跑，終點小油坑"
+        ]
+      }
     },
     {
       "title": "南科園區盃－道爺湖繞圈賽",
