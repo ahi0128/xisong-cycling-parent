@@ -4,9 +4,9 @@
     {
       "month": "2026-11",
       "opening": 0,
-      "income": 949,
+      "income": 2739,
       "expense": 1920,
-      "closing": -971,
+      "closing": 819,
       "details": [
         {
           "date": "2026-11-03",
@@ -23,6 +23,13 @@
           "note": ""
         },
         {
+          "date": "2026-11-20",
+          "kind": "income",
+          "category": "加油",
+          "amount": 1790,
+          "note": ""
+        },
+        {
           "date": "2026-11-25",
           "kind": "expense",
           "category": "香蕉",
@@ -33,10 +40,10 @@
     },
     {
       "month": "2026-12",
-      "opening": -971,
+      "opening": 819,
       "income": 15500,
       "expense": 0,
-      "closing": 14529,
+      "closing": 16319,
       "details": [
         {
           "date": "2026-12-02",
