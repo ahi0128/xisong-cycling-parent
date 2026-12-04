@@ -29,7 +29,17 @@
       "venue": "新北市",
       "discipline": "綜合賽會",
       "registrationNote": "報名期限待公告",
-      "source": "https://www.t-sports.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=8f05f64e7b7dee029f9b887c16336b39&id=502f4edfb925e407&mserno=80f554463f3ffb1cdf8c2eca4d6fe9ec"
+      "source": "https://www.t-sports.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=8f05f64e7b7dee029f9b887c16336b39&id=502f4edfb925e407&mserno=80f554463f3ffb1cdf8c2eca4d6fe9ec",
+      "scheduleDetails": {
+        "source": "https://nyes.ylc.edu.tw/News_Content.aspx?n=109159&s=405406",
+        "entries": [
+          "4/9–10 場地練習｜臺中市立自由車場（清水）",
+          "4/11–13 場地賽｜臺中市立自由車場（清水）",
+          "4/14 登山車越野賽｜臺中市老外林道",
+          "4/19 個人公路計時賽｜新北市金山區磺清大橋",
+          "4/20 個人公路賽｜新北市金山區磺清大橋起跑，終點小油坑"
+        ]
+      }
     },
     {
       "title": "116 年全國運動會",
