@@ -5,8 +5,8 @@
       "month": "2026-11",
       "opening": 0,
       "income": 0,
-      "expense": 6391,
-      "closing": -6391,
+      "expense": 6796,
+      "closing": -6796,
       "details": [
         {
           "date": "2026-11-03",
@@ -56,15 +56,22 @@
           "category": "標籤、S形掛鉤",
           "amount": 155,
           "note": ""
+        },
+        {
+          "date": "2026-11-25",
+          "kind": "expense",
+          "category": "補給",
+          "amount": 405,
+          "note": ""
         }
       ]
     },
     {
       "month": "2026-12",
-      "opening": -6391,
+      "opening": -6796,
       "income": 15500,
       "expense": 0,
-      "closing": 9109,
+      "closing": 8704,
       "details": [
         {
           "date": "2026-12-02",
