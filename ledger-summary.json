@@ -111,9 +111,9 @@
     {
       "month": "2026-12",
       "opening": -10270,
-      "income": 16000,
-      "expense": 3290,
-      "closing": 2440,
+      "income": 16500,
+      "expense": 3600,
+      "closing": 2630,
       "details": [
         {
           "date": "2026-12-01",
@@ -355,6 +355,20 @@
         },
         {
           "date": "2026-12-04",
+          "kind": "income",
+          "category": "隊費（2026-12）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "expense",
+          "category": "補給",
+          "amount": 310,
+          "note": ""
+        },
+        {
+          "date": "2026-12-07",
           "kind": "income",
           "category": "隊費（2026-12）",
           "amount": 500,
