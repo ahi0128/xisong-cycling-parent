@@ -60,24 +60,25 @@
       "registrationUrl": "https://www.eventpal.com.tw/FOAS/actions/ActivityIndex.action?seqno=42096baa-afc9-4bd7-8403-27454750e632&showTabContent="
     },
     {
-      "title": "國際自由車環台公路大賽",
-      "start": "2027-03-14",
-      "end": "2027-04-01",
-      "discipline": "公路",
-      "venue": "臺灣",
-      "status": "UCI 公開資料日期有出入，待主辦單位確認",
-      "source": "https://www.uci.org/competition-details/2027/ROA/80113",
-      "displayDate": "日期待核對（UCI 列表 3/14–18，詳情 3/28–4/1）",
-      "registrationNote": "UCI 菁英男子分站賽，車隊參賽資訊待主辦單位確認"
-    },
-    {
       "title": "第17屆雙主場輪霸西濱",
       "start": "2027-03-14",
       "end": "2027-03-14",
       "discipline": "公路挑戰",
       "status": "日期已公告",
-      "source": "https://taiwanbike.org/index.php/2013-02-22-09-17-16",
-      "registrationNote": "主辦行事曆已列報名入口，報名頁與截止日期待核對"
+      "source": "https://taiwanbike.org/index.php?Itemid=55&id=29%3A2009-07-18-17-15-55&option=com_content&view=category",
+      "registrationNote": "主辦方已提供線上報名入口，截止日待核對",
+      "venue": "新北市八里訊塘廣場／苗栗縣後龍水尾天文宮",
+      "registrationUrl": "https://taiwanbike.org/index.php/2012-01-17-13-13-47"
+    },
+    {
+      "title": "國際自由車環台公路大賽",
+      "start": "2027-03-28",
+      "end": "2027-04-01",
+      "discipline": "公路",
+      "venue": "臺灣",
+      "status": "UCI 賽曆與分站頁已列日期",
+      "source": "https://www.uci.org/competition-details/2027/ROA/80113",
+      "registrationNote": "UCI 菁英男子分站賽，車隊參賽資訊待主辦單位確認"
     },
     {
       "title": "116 年全中運",
