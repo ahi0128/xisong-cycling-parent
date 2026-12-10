@@ -111,9 +111,9 @@
     {
       "month": "2026-12",
       "opening": -10270,
-      "income": 17500,
-      "expense": 6020,
-      "closing": 1210,
+      "income": 19000,
+      "expense": 9035,
+      "closing": -305,
       "details": [
         {
           "date": "2026-12-01",
@@ -382,6 +382,13 @@
           "note": ""
         },
         {
+          "date": "2026-12-08",
+          "kind": "expense",
+          "category": "冰箱",
+          "amount": 1500,
+          "note": ""
+        },
+        {
           "date": "2026-12-09",
           "kind": "income",
           "category": "隊費（2026-12）",
@@ -393,6 +400,48 @@
           "kind": "income",
           "category": "隊費（2026-12）",
           "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-09",
+          "kind": "income",
+          "category": "隊費（2026-12）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-09",
+          "kind": "income",
+          "category": "隊費（2026-12）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-09",
+          "kind": "income",
+          "category": "隊費（2026-12）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-09",
+          "kind": "expense",
+          "category": "營養品",
+          "amount": 1234,
+          "note": ""
+        },
+        {
+          "date": "2026-12-09",
+          "kind": "expense",
+          "category": "加油",
+          "amount": 191,
+          "note": ""
+        },
+        {
+          "date": "2026-12-10",
+          "kind": "expense",
+          "category": "舒跑",
+          "amount": 90,
           "note": ""
         }
       ]
