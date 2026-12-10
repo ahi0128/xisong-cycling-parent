@@ -111,9 +111,9 @@
     {
       "month": "2026-12",
       "opening": -10270,
-      "income": 19000,
+      "income": 19500,
       "expense": 9035,
-      "closing": -305,
+      "closing": 195,
       "details": [
         {
           "date": "2026-12-01",
@@ -442,6 +442,13 @@
           "kind": "expense",
           "category": "舒跑",
           "amount": 90,
+          "note": ""
+        },
+        {
+          "date": "2026-12-10",
+          "kind": "income",
+          "category": "隊費（2026-12）",
+          "amount": 500,
           "note": ""
         }
       ]
