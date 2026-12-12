@@ -112,8 +112,8 @@
       "month": "2026-12",
       "opening": -10270,
       "income": 19500,
-      "expense": 9517,
-      "closing": -287,
+      "expense": 10017,
+      "closing": -787,
       "details": [
         {
           "date": "2026-12-01",
@@ -464,6 +464,13 @@
           "category": "補給",
           "amount": 267,
           "note": "銅鑼燒"
+        },
+        {
+          "date": "2026-12-12",
+          "kind": "expense",
+          "category": "補給",
+          "amount": 500,
+          "note": "寶礦力粉"
         }
       ]
     }
