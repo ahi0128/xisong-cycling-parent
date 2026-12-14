@@ -4,10 +4,17 @@
     {
       "month": "2026-11",
       "opening": 0,
-      "income": 10000,
+      "income": 11655,
       "expense": 10270,
-      "closing": -270,
+      "closing": 1385,
       "details": [
+        {
+          "date": "2026-11-01",
+          "kind": "income",
+          "category": "11月前帳務總結",
+          "amount": 1655,
+          "note": "115年11月前隊費總結"
+        },
         {
           "date": "2026-11-03",
           "kind": "expense",
@@ -250,10 +257,10 @@
     },
     {
       "month": "2026-12",
-      "opening": -270,
+      "opening": 1385,
       "income": 9500,
       "expense": 10017,
-      "closing": -787,
+      "closing": 868,
       "details": [
         {
           "date": "2026-12-01",
