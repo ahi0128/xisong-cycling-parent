@@ -4,9 +4,9 @@
     {
       "month": "2026-11",
       "opening": 0,
-      "income": 0,
+      "income": 10000,
       "expense": 10270,
-      "closing": -10270,
+      "closing": -270,
       "details": [
         {
           "date": "2026-11-03",
@@ -104,6 +104,146 @@
           "kind": "expense",
           "category": "單車耗材、補給",
           "amount": 497,
+          "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "income",
+          "category": "隊費（2026-11）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "income",
+          "category": "隊費（2026-11）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "income",
+          "category": "隊費（2026-11）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "income",
+          "category": "隊費（2026-11）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "income",
+          "category": "隊費（2026-11）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "income",
+          "category": "隊費（2026-11）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "income",
+          "category": "隊費（2026-11）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "income",
+          "category": "隊費（2026-11）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "income",
+          "category": "隊費（2026-11）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "income",
+          "category": "隊費（2026-11）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "income",
+          "category": "隊費（2026-11）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "income",
+          "category": "隊費（2026-11）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "income",
+          "category": "隊費（2026-11）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "income",
+          "category": "隊費（2026-11）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "income",
+          "category": "隊費（2026-11）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "income",
+          "category": "隊費（2026-11）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "income",
+          "category": "隊費（2026-11）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "income",
+          "category": "隊費（2026-11）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "income",
+          "category": "隊費（2026-11）",
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "income",
+          "category": "隊費（2026-11）",
+          "amount": 500,
           "note": ""
         }
       ]
