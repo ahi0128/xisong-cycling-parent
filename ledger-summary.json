@@ -258,9 +258,9 @@
     {
       "month": "2026-12",
       "opening": 1385,
-      "income": 9500,
+      "income": 10000,
       "expense": 10017,
-      "closing": 868,
+      "closing": 1368,
       "details": [
         {
           "date": "2026-12-01",
@@ -478,6 +478,13 @@
           "category": "補給",
           "amount": 500,
           "note": "寶礦力粉"
+        },
+        {
+          "date": "2026-12-17",
+          "kind": "income",
+          "category": "隊費（2026-12）",
+          "amount": 500,
+          "note": ""
         }
       ]
     }
