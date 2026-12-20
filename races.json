@@ -76,11 +76,24 @@
       "start": "2027-03-14",
       "end": "2027-03-14",
       "discipline": "公路挑戰",
-      "status": "日期已公告",
-      "source": "https://taiwanbike.org/index.php?Itemid=55&id=29%3A2009-07-18-17-15-55&option=com_content&view=category",
-      "registrationNote": "主辦方已提供線上報名入口，截止日待核對",
+      "status": "簡章已公告",
+      "source": "https://taiwanbike.org/index.php/704",
+      "registrationNote": "1/28 24:00 截止，依主辦方公告。",
       "venue": "新北市八里訊塘廣場／苗栗縣後龍水尾天文宮",
-      "registrationUrl": "https://taiwanbike.org/index.php/2012-01-17-13-13-47"
+      "registrationUrl": "https://bao-ming.com/eb/content/7226",
+      "registrationDeadline": "2027-01-28"
+    },
+    {
+      "title": "2027 萬眾騎 BIKE",
+      "start": "2027-03-20",
+      "end": "2027-03-20",
+      "discipline": "公路挑戰",
+      "venue": "臺中市神岡區社口萬興宮",
+      "status": "簡章已公告",
+      "source": "https://lohasnet.tw/Folkbiking2027/",
+      "registrationDeadline": "2027-01-17",
+      "registrationNote": "額滿提前截止。",
+      "registrationUrl": "https://lohasnet.tw/Folkbiking2027/"
     },
     {
       "title": "國際自由車環台公路大賽",
@@ -102,7 +115,7 @@
       "source": "https://www.t-sports.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=8f05f64e7b7dee029f9b887c16336b39&id=502f4edfb925e407&mserno=80f554463f3ffb1cdf8c2eca4d6fe9ec",
       "registrationNote": "報名期限待公告",
       "scheduleDetails": {
-        "source": "https://nyes.ylc.edu.tw/News_Content.aspx?n=109159&s=405406",
+        "source": "https://ws.sports.gov.tw/Download.ashx?n=MTYu6Ieq55Sx6LuKLTExNuW5tOWFqOS4remBi%2BaKgOihk%2BaJi%2BWGii5wZGY%3D&u=L0ZTMDEvRmlsZVBhdGgvMS9yZWxmaWxlLzAvNzkwNy8xNDI1ODc5Ny1jMWE4LTQyZTYtOTYwZi1hOGMyYTFhODkxZDQucGRm",
         "entries": [
           "4/9–10 場地練習｜臺中市立自由車場（清水）",
           "4/11–13 場地賽｜臺中市立自由車場（清水）",
