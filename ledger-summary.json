@@ -259,8 +259,8 @@
       "month": "2026-12",
       "opening": 1385,
       "income": 10000,
-      "expense": 10017,
-      "closing": 1368,
+      "expense": 11399,
+      "closing": -14,
       "details": [
         {
           "date": "2026-12-01",
@@ -484,6 +484,13 @@
           "kind": "income",
           "category": "隊費（2026-12）",
           "amount": 500,
+          "note": ""
+        },
+        {
+          "date": "2026-12-17",
+          "kind": "expense",
+          "category": "加油",
+          "amount": 1382,
           "note": ""
         }
       ]
