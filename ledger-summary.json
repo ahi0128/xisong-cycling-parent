@@ -259,8 +259,8 @@
       "month": "2026-12",
       "opening": 1385,
       "income": 10000,
-      "expense": 16478,
-      "closing": -5093,
+      "expense": 16558,
+      "closing": -5173,
       "details": [
         {
           "date": "2026-12-01",
@@ -527,6 +527,13 @@
           "category": "摩托車租借*2",
           "amount": 1000,
           "note": "台東摩托車租借*2"
+        },
+        {
+          "date": "2026-12-19",
+          "kind": "expense",
+          "category": "補給冰塊🧊",
+          "amount": 80,
+          "note": "補給冰塊🧊"
         },
         {
           "date": "2026-12-20",
