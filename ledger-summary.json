@@ -259,8 +259,8 @@
       "month": "2026-12",
       "opening": 1385,
       "income": 10000,
-      "expense": 15398,
-      "closing": -4013,
+      "expense": 16478,
+      "closing": -5093,
       "details": [
         {
           "date": "2026-12-01",
@@ -513,6 +513,20 @@
           "category": "補給",
           "amount": 269,
           "note": ""
+        },
+        {
+          "date": "2026-12-19",
+          "kind": "expense",
+          "category": "機車加油",
+          "amount": 80,
+          "note": "台東公路計時賽"
+        },
+        {
+          "date": "2026-12-19",
+          "kind": "expense",
+          "category": "摩托車租借*2",
+          "amount": 1000,
+          "note": "台東摩托車租借*2"
         },
         {
           "date": "2026-12-20",
