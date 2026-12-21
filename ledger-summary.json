@@ -259,8 +259,8 @@
       "month": "2026-12",
       "opening": 1385,
       "income": 10000,
-      "expense": 13906,
-      "closing": -2521,
+      "expense": 15398,
+      "closing": -4013,
       "details": [
         {
           "date": "2026-12-01",
@@ -512,6 +512,13 @@
           "kind": "expense",
           "category": "補給",
           "amount": 269,
+          "note": ""
+        },
+        {
+          "date": "2026-12-20",
+          "kind": "expense",
+          "category": "加油",
+          "amount": 1492,
           "note": ""
         }
       ]
