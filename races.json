@@ -113,7 +113,9 @@
       "venue": "新北市",
       "status": "大會會期；自由車場地賽提前舉行",
       "source": "https://www.t-sports.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=8f05f64e7b7dee029f9b887c16336b39&id=502f4edfb925e407&mserno=80f554463f3ffb1cdf8c2eca4d6fe9ec",
-      "registrationNote": "報名期限待公告",
+      "registrationDeadline": "2027-01-15",
+      "registrationNote": "自由車第一梯次大會線上註冊至 2027/1/15（五）17:00（臺北時間）；由學校辦理，校內截止以體育組通知為準。",
+      "registrationUrl": "https://regsport.utk.com.tw/",
       "scheduleDetails": {
         "source": "https://ws.sports.gov.tw/Download.ashx?n=MTYu6Ieq55Sx6LuKLTExNuW5tOWFqOS4remBi%2BaKgOihk%2BaJi%2BWGii5wZGY%3D&u=L0ZTMDEvRmlsZVBhdGgvMS9yZWxmaWxlLzAvNzkwNy8xNDI1ODc5Ny1jMWE4LTQyZTYtOTYwZi1hOGMyYTFhODkxZDQucGRm",
         "entries": [
