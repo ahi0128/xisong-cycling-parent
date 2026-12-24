@@ -295,9 +295,6 @@ if(previewDay && taipeiDay >= previewDay && taipeiDay < weekStart){
  message.textContent = '目前尚無當週已發布的訓練課表。';
  trainingPanel.replaceChildren(heading,message);
 }
-for(const cell of trainingPanel.querySelectorAll('td')){
- cell.textContent=cell.textContent.replace(/來源未登載(?:共同|計畫)課表/g,'依教練當日安排');
-}
 const parentGroups=[
  {home:'#home',panels:['home']},
  {home:'#team-dues',panels:['team-dues','monthly-reports'],tabs:{'team-dues':'隊費說明','monthly-reports':'收支月報'}},
@@ -540,14 +537,15 @@ const ledgerSummary=fetch('./ledger-summary.json',{cache:'no-store'}).then(respo
  try{
   let events;
   for(const url of ['https://raw.githubusercontent.com/ahi0128/xisong-cycling-parent/main/team-races.json?v='+Date.now(),'./team-races.json']){
-   try{const response=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(5000)});if(response.ok){events=(await response.json()).events;break}}catch{}
+   try{const response=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(5000)});if(response.ok){const data=await response.json();if(Array.isArray(data.events)){events=data.events;break}}}catch{}
   }
-  const next=(events||[]).filter(event=>(event.end||event.start)>=today).sort((a,b)=>a.start.localeCompare(b.start))[0];
+  if(!events)throw new Error('Race list unavailable');
+  const next=events.filter(event=>/^\d{4}-\d{2}-\d{2}$/.test(event?.start)&&(event.end||event.start)>=today).sort((a,b)=>a.start.localeCompare(b.start))[0];
   race.replaceChildren();
   if(!next)race.append(tag('p','目前尚無已公告的車隊參賽行程。'));
   else{
    const days=Math.round((Date.parse(next.start)-Date.parse(today))/86400000);
-   race.append(tag('p',days>0?'還有 '+days+' 天':'比賽進行中','home-big'),tag('p',next.title),tag('p',(next.end&&next.end!==next.start?next.start+' 至 '+next.end:next.start)+'｜'+(next.venue||'地點待公告')));
+   race.append(tag('p',days>0?'還有 '+days+' 天':days===0?'今天有賽事':'賽程期間','home-big'),tag('p',next.title),tag('p',(next.end&&next.end!==next.start?next.start+' 至 '+next.end:next.start)+'｜'+(next.venue||'地點待公告')));
   }
  }catch{race.textContent='暫時無法載入賽程。'}
  // Latest ledger month.
