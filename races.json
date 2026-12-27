@@ -60,6 +60,16 @@
       "registrationUrl": "https://www.eventpal.com.tw/FOAS/actions/ActivityIndex.action?seqno=42096baa-afc9-4bd7-8403-27454750e632&showTabContent="
     },
     {
+      "title": "2027 春季 KOM 系列－陽明山王",
+      "start": "2027-03-06",
+      "end": "2027-03-06",
+      "venue": "臺北陽明山",
+      "discipline": "公路爬坡",
+      "source": "https://www.cyclist.org.tw/event_txt.asp?pno=1377",
+      "status": "日期已公告",
+      "registrationNote": "主辦方活動列表標示待開放。"
+    },
+    {
       "title": "2027 LAVA 玩賽樂園 350 自行車挑戰",
       "start": "2027-03-13",
       "end": "2027-03-14",
@@ -104,6 +114,16 @@
       "status": "UCI 賽曆與分站頁已列日期",
       "source": "https://www.uci.org/competition-details/2027/ROA/80113",
       "registrationNote": "UCI 菁英男子分站賽，車隊參賽資訊待主辦單位確認"
+    },
+    {
+      "title": "2027 環花東國際自行車賽暨團隊計時賽",
+      "start": "2027-04-09",
+      "end": "2027-04-11",
+      "venue": "花蓮／臺東",
+      "discipline": "公路／團隊計時",
+      "source": "https://www.cyclist.org.tw/event_txt.asp?pno=1386",
+      "status": "日期已公告",
+      "registrationNote": "主辦方活動列表標示待開放。"
     },
     {
       "title": "116 年全中運",
