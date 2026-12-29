@@ -90,6 +90,23 @@
     }
     content.append(section);
    }
+   const heading=element('h3','本週訓練課表');
+   content.prepend(heading);
+   const schedule=element('div','');heading.after(schedule);
+   const rows=data.training||[];
+   if(!rows.length)schedule.textContent='目前尚無可查閱的當週課表。';
+   for(const group of new Set(rows.map(row=>row[0]))){
+    schedule.append(element('h4',group));
+    const wrapper=element('div','');wrapper.className='table-wrap';
+    const table=element('table',''), header=table.createTHead().insertRow();
+    for(const label of ['日期','晨操','專項訓練'])header.append(element('th',label));
+    const body=table.createTBody();
+    for(const row of rows.filter(row=>row[0]===group)){
+     const tr=body.insertRow();
+     for(const value of row.slice(1)){const cell=tr.insertCell();cell.textContent=value;cell.style.whiteSpace='pre-line';}
+    }
+    wrapper.append(table);schedule.append(wrapper);
+   }
  }
  async function refresh(){
   const current=++version;cancelRequests();content.replaceChildren();reveal();
