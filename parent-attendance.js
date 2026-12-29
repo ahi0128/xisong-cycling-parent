@@ -12,8 +12,14 @@
   }
   return data;
  }
+ function examTime(value){
+  if(value===null||value===undefined||value==='')return '—';
+  const cents=Number(value);
+  if(!Number.isFinite(cents))return '—';
+  return Math.floor(cents/6000)+':'+((cents%6000)/100).toFixed(2).padStart(5,'0');
+ }
  async function refresh(){
-  const current=++version;status.textContent='正在讀取差勤…';content.replaceChildren();
+  const current=++version;status.textContent='正在讀取差勤與術科成績…';content.replaceChildren();
   try{
    const data=await request('parent.attendance');
    if(current!==version)return;
@@ -28,6 +34,23 @@
      head.append(tr);table.append(head);
      const body=element('tbody','');
      for(const row of child.rows){const line=element('tr','');for(const value of [row.date,row.period,row.status,row.reason||'—',row.deduction])line.append(element('td',String(value)));body.append(line);}
+     table.append(body);wrap.append(table);section.append(wrap);
+    }
+    section.append(element('h4','已確認術科成績'));
+    if(child.examError)section.append(element('p','術科成績暫時無法載入，請稍後重新整理。'));
+    else if(!Array.isArray(child.exams))section.append(element('p','術科查詢功能等待服務更新。'));
+    else if(!child.exams.length)section.append(element('p','目前尚無已確認的術科成績。'));
+    else{
+     const wrap=element('div','');wrap.className='table-wrap';
+     const table=element('table',''),head=element('thead',''),labels=element('tr','');
+     for(const title of ['測驗日期','項目','狀態','原始時間','術科分數','差勤扣分','扣分後成績','差勤評分期間'])labels.append(element('th',title));
+     head.append(labels);table.append(head);
+     const body=element('tbody','');
+     for(const exam of child.exams){
+      const row=element('tr','');
+      for(const value of [exam.date,exam.event==='sprint'?'300 公尺上坡衝刺':'中央社區爬坡',exam.status,examTime(exam.time),exam.score??'—',exam.deduction,exam.total??'—',exam.start+' 至 '+exam.end])row.append(element('td',String(value)));
+      body.append(row);
+     }
      table.append(body);wrap.append(table);section.append(wrap);
     }
     content.append(section);
