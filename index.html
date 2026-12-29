@@ -198,10 +198,15 @@ main{max-width:850px;margin:auto;padding:20px}section+section{margin-top:14px}.a
 </tbody></table></div>
 </section>
 <section class="card parent-panel" id="attendance-info" hidden>
-<h2>車隊差勤公告</h2>
-<p>教練會按訓練時段登錄到課、請假、缺課、遲到及早退。需要請假、提早離隊或核對個人差勤時，請透過原有的車隊聯絡管道通知教練，並告知日期與訓練時段。</p>
-<p>個別差勤由教練私下與家長確認。</p>
-</section>
+<h2>孩子的當週差勤</h2><div id="parentAttendance">
+<p>請使用已登記的家長 Google 帳號登入，可查閱孩子本週已登錄的差勤及核准請假事由。</p>
+<div id="parentGoogleLogin"></div>
+<button id="parentAttendanceRefresh" type="button" hidden>重新整理</button>
+<button id="parentAttendanceLogout" type="button" hidden>登出</button>
+<p id="parentAttendanceStatus" role="status">請登入 Google 帳號。</p>
+<div id="parentAttendanceRows"></div>
+<p>缺課扣 2 分，遲到、早退各扣 1 分，遲到及早退扣 2 分，核准請假不扣分。此處列當週合計，術科成績依各場次評分期間計算。</p>
+</div></section>
 </main>
 <script>
 function stackTable(table) {
@@ -570,5 +575,7 @@ const ledgerSummary=fetch('./ledger-summary.json',{cache:'no-store'}).then(respo
  }catch{ledger.textContent='暫時無法載入月報。'}
 })();
 </script>
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<script src="./parent-attendance.js?v=1"></script>
 </body>
 </html>
