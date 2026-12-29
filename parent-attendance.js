@@ -28,15 +28,16 @@
   logoutButton.hidden=false;
  }
  async function request(action,fields={}){
+  const requestSession=Object.prototype.hasOwnProperty.call(fields,'session')?fields.session:session;
   const controller=new AbortController();activeRequests.add(controller);
   const timeout=setTimeout(()=>controller.abort(),35000);
   try{
-   const r=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},credentials:'omit',cache:'no-store',signal:controller.signal,body:JSON.stringify({action,session,...fields})});
+   const r=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},credentials:'omit',cache:'no-store',signal:controller.signal,body:JSON.stringify({action,session:requestSession,...fields})});
    if(!r.ok)throw Error('家長查詢連線失敗，請按重新整理重試。');
    let data;try{data=await r.json();}catch{throw Error('查詢服務未回傳資料，請稍後重試。');}
    if(!data||typeof data!=='object')throw Error('查詢回應不完整，請稍後重試。');
    if(data.error){
-    if(data.error==='sign_in_required')clearSession();
+    if(data.error==='sign_in_required'&&requestSession===session)clearSession();
     const messages={parent_unmapped:'登入帳號未登記親子對應，請確認選用已提供給教練的家長 Email。',forbidden:'Google 帳號驗證未通過，請重新登入。',sign_in_required:'登入已失效，請重新登入 Google 帳號。',request_failed:'家長資料讀取失敗，請按重新整理；若仍失敗請將此訊息告訴教練。',invalid_request:'登入資料不完整，請重新登入。'};
     throw Error(messages[data.error]||'家長查詢暫時無法使用，請稍後重試。');
    }
