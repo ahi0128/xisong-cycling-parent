@@ -3,6 +3,7 @@
  const refreshButton=document.getElementById('parentAttendanceRefresh'),logoutButton=document.getElementById('parentAttendanceLogout');
  const flowKey='xisong-parent-signin',sessionKey='xisong-parent-session-v1';
  const endpoint='https://script.google.com/macros/s/AKfycbyo3sYe-g2pTz5I7TBYchMLA0dsAxuM2bKeaOIAkhQ30AOLEjHQFkcFavihKR9RF6cBug/exec';
+ const lineBlocked=Boolean(window.xisongLineBrowser);
  let session,account='',version=0;
  const activeRequests=new Set();
  const element=(tag,text)=>{const el=document.createElement(tag);el.textContent=text;return el;};
@@ -100,6 +101,7 @@
  }
  const encode=bytes=>btoa(String.fromCharCode(...new Uint8Array(bytes))).replaceAll('+','-').replaceAll('/','_').replace(/=+$/,'');
  async function startLogin(){
+  if(lineBlocked){status.textContent='請複製上方網址，改用 Safari 或 Chrome 登入。';return;}
   ++version;cancelRequests();clearSession();reveal();status.textContent='正在前往 Google 驗證帳號…';loginButton.disabled=true;
   try{
    const verifier=encode(crypto.getRandomValues(new Uint8Array(32))),state=encode(crypto.getRandomValues(new Uint8Array(32)));
@@ -111,6 +113,7 @@
   }catch{status.textContent='無法啟動 Google 登入。請以 Safari 或 Chrome 開啟，並允許此網站使用工作階段儲存。';loginButton.disabled=false;}
  }
  async function restore(){
+  if(lineBlocked){clearSession();loginButton.disabled=true;refreshButton.hidden=true;status.textContent='請改用 Safari 或 Chrome 查詢孩子資料。';return;}
   refreshButton.hidden=false;logoutButton.hidden=true;
   const params=new URLSearchParams(location.search);
   if(params.has('code')||params.has('error')){
