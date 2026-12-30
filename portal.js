@@ -124,6 +124,22 @@ function stackTable(table) {
    if(!home.querySelector('li'))home.textContent='課表暫時無法載入。';
   }finally{button.disabled=false;}
  }
+ // 每日一讀是公開的新知內容，不放在後端的 ParentPortal.html，由這裡加進選單與首頁。
+ function addDailyRead(){
+  const link=element('a','每日一讀');link.href='#daily-read';document.querySelector('.parent-nav').append(link);
+  const panel=element('section','');panel.id='daily-read';panel.className='card parent-panel';panel.hidden=true;$('portal').append(panel);
+  const card=element('section',''),body=element('div','載入中…'),more=element('a','閱讀全文');
+  card.className='card';body.className='home-body';more.className='more';more.href='#daily-read';
+  card.append(element('h2','每日一讀'),body,more);document.querySelector('.home-grid').prepend(card);
+  window.dailyRead.index().then(([latest])=>{
+   if(!latest){body.textContent='目前還沒有文章。';return;}
+   body.replaceChildren(element('p',window.dailyRead.day(latest.date)+'｜'+latest.category),element('p',latest.title));
+   body.lastChild.style.fontWeight='700';
+  }).catch(()=>{body.textContent='暫時無法載入。';});
+  let mounted=false;
+  const show=()=>{if(location.hash==='#daily-read'&&!mounted){mounted=true;void window.dailyRead.mount(panel);}};
+  window.addEventListener('hashchange',show);show();
+ }
  async function open(expires){
   loginButton.hidden=true;loginStatus.textContent='登入完成，正在載入家長頁…';
   let portal;
@@ -133,6 +149,7 @@ function stackTable(table) {
    loginButton.hidden=false;loginStatus.textContent=error.message;return;
   }
   $('portal').innerHTML=portal.html;
+  addDailyRead();
   $('parentLogin').hidden=true;$('parentAccount').hidden=false;
   $('parentAccountName').textContent='已登入：'+account;
   $('parentAttendanceRefresh').onclick=()=>void refreshAttendance();
@@ -275,6 +292,7 @@ const parentGroups=[
  {home:'#home',panels:['home']},
  {home:'#team-dues',panels:['team-dues','monthly-reports'],tabs:{'team-dues':'隊費說明','monthly-reports':'收支月報'}},
  {home:'#training',panels:['training','attendance-info'],together:true},
+ {home:'#daily-read',panels:['daily-read']},
  {home:'#team-calendar',panels:['team-calendar','race-calendar','international-calendar'],tabs:{'team-calendar':'車隊參賽','race-calendar':'國內賽事','international-calendar':'國際賽事'}}
 ];
 function showParentPanel(){
